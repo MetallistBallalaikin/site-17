@@ -6,7 +6,7 @@ SUBSYSTEM_DEF(air)
 	)
 	priority = FIRE_PRIORITY_AIR
 	wait = 0.5 SECONDS
-	flags = SS_BACKGROUND
+	flags = SS_NO_FIRE //disabled atmos
 	runlevels = RUNLEVEL_GAME | RUNLEVEL_POSTGAME
 
 	var/cached_cost = 0
