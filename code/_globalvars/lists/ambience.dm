@@ -1,17 +1,19 @@
-GLOBAL_LIST_INIT(generic_ambience,list(
-	'sound/ambience/general/ambigen1.ogg',
-	'sound/ambience/general/ambigen2.ogg',
-	'sound/ambience/general/ambigen3.ogg',
-	'sound/ambience/general/ambigen4.ogg',
-	'sound/ambience/general/ambigen5.ogg',
-	'sound/ambience/general/ambigen6.ogg',
-	'sound/ambience/general/ambigen7.ogg',
-	'sound/ambience/general/ambigen8.ogg',
-	'sound/ambience/general/ambigen9.ogg',
-	'sound/ambience/general/ambigen10.ogg',
-	'sound/ambience/general/ambigen11.ogg',
-	'sound/ambience/general/ambigen13.ogg',
-	'sound/ambience/general/ambigen14.ogg',
+GLOBAL_LIST_INIT(generic_ambience,list( //scp cb ambient
+	'sound/ambience/general/Ambient1.ogg',
+	'sound/ambience/general/Ambient2.ogg',
+	'sound/ambience/general/Ambient3.ogg',
+	'sound/ambience/general/Ambient4.ogg',
+	'sound/ambience/general/Ambient5.ogg',
+	'sound/ambience/general/Ambient6.ogg',
+	'sound/ambience/general/Ambient7.ogg',
+	'sound/ambience/general/Ambient8.ogg',
+	'sound/ambience/general/Ambient9.ogg',
+	'sound/ambience/general/Ambient10.ogg',
+	'sound/ambience/general/Ambient11.ogg',
+	'sound/ambience/general/Ambient12.ogg',
+	'sound/ambience/general/Ambient13.ogg',
+	'sound/ambience/general/Ambient14.ogg',
+	'sound/ambience/general/Ambient15.ogg',
 ))
 
 GLOBAL_LIST_INIT(holy_ambience,list(
