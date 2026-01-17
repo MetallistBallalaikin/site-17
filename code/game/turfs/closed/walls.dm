@@ -1,4 +1,5 @@
 /turf/closed/wall
+	var/obj/effect/shadow_overlay/wall/shadow
 	name = "wall"
 	desc = "A huge chunk of iron used to separate rooms."
 	icon = 'icons/turf/walls/wall.dmi'
@@ -36,6 +37,10 @@
 
 /turf/closed/wall/Initialize(mapload)
 	. = ..()
+	shadow = new(loc)
+	shadow.pixel_x = -8
+	shadow.pixel_y = -8
+
 	if(!can_engrave)
 		ADD_TRAIT(src, TRAIT_NOT_ENGRAVABLE, INNATE_TRAIT)
 	if(is_station_level(z))
@@ -67,6 +72,9 @@
 	dismantle_wall(TRUE, FALSE)
 
 /turf/closed/wall/Destroy()
+	if(shadow)
+		qdel(shadow)
+
 	if(is_station_level(z))
 		GLOB.station_turfs -= src
 	return ..()

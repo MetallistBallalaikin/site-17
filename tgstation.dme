@@ -2134,6 +2134,10 @@
 #include "code\datums\wounds\pierce.dm"
 #include "code\datums\wounds\slash.dm"
 #include "code\datums\wounds\scars\_scars.dm"
+// SCP Site-17: Facility Commotion — Shadows
+#include "code/modules/shadows/shadow.dm"
+#include "code/modules/shadows/shadow_plane_master.dm"
+#include "code/modules/shadows/shadow_overlays.dm"
 #include "code\game\atoms_movable.dm"
 #include "code\game\communications.dm"
 #include "code\game\data_huds.dm"
@@ -3047,6 +3051,7 @@
 #include "code\game\turfs\closed\_closed.dm"
 #include "code\game\turfs\closed\indestructible.dm"
 #include "code\game\turfs\closed\minerals.dm"
+#include "code/modules/shadows/shadow_overlays.dm" //shadows
 #include "code\game\turfs\closed\walls.dm"
 #include "code\game\turfs\closed\wall\material_walls.dm"
 #include "code\game\turfs\closed\wall\mineral_walls.dm"

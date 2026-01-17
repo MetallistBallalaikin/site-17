@@ -27,6 +27,12 @@
  * client can be deleted mid-execution of this proc, chiefly on parent calls, with lag
  */
 /mob/Login()
+	. = ..()
+
+	if(client)
+		var/obj/screen/plane_master/shadow/S = new
+		client.screen += S
+
 	if(!client)
 		return FALSE
 
