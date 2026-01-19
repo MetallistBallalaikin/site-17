@@ -1,5 +1,4 @@
 /turf/closed/wall
-	var/obj/effect/shadow_overlay/wall/shadow
 	name = "wall"
 	desc = "A huge chunk of iron used to separate rooms."
 	icon = 'icons/turf/walls/wall.dmi'
@@ -20,6 +19,8 @@
 	canSmoothWith = SMOOTH_GROUP_WALLS
 
 	rcd_memory = RCD_MEMORY_WALL
+	//dynamic shadow layer
+	var/obj/effect/shadow_overlay/wall/shadow
 	///bool on whether this wall can be chiselled into
 	var/can_engrave = TRUE
 	///lower numbers are harder. Used to determine the probability of a hulk smashing through.

@@ -379,3 +379,9 @@ INITIALIZE_IMMEDIATE(/turf/closed/indestructible/splashscreen)
 	smoothing_flags = SMOOTH_BITMASK
 	smoothing_groups = SMOOTH_GROUP_WALLS
 	canSmoothWith = SMOOTH_GROUP_WALLS
+
+/turf/closed/facility
+	name = "Facility wall"
+	desc = ""
+	icon = 'icons/turf/walls/bimmer_walls.dmi'
+	icon_state = "wall-0"
