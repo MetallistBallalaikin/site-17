@@ -373,3 +373,6 @@
 
 /turf/open/floor/asphalt/lavaland/outdoors
 	planetary_atmos = TRUE
+
+/turf/open/floor/asphalt/outdoors/foundation
+	baseturfs = /turf/open/floor/plating

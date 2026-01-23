@@ -274,3 +274,12 @@
 	icon = MAP_SWITCH('icons/turf/walls/plastitanium_wall.dmi', 'icons/turf/walls/misc_wall.dmi')
 	icon_state = MAP_SWITCH("plastitanium_wall-0", "plastitanium_overspace")
 	fixed_underlay = list("space" = TRUE)
+
+/turf/closed/wall/r_wall/facility
+	name = "Facility wall"
+	desc = ""
+	icon = 'icons/turf/walls/bimmer_walls.dmi'
+	icon_state = "wall-0"
+	smoothing_flags = SMOOTH_BITMASK
+	smoothing_groups = SMOOTH_GROUP_WALLS + SMOOTH_GROUP_CLOSED_TURFS
+	canSmoothWith = SMOOTH_GROUP_WALLS
