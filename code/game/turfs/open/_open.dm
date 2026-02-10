@@ -383,6 +383,11 @@
 	icon_state = /turf/open/floor/stone::icon_state
 	name = /turf/open/floor/stone::name
 
+/turf/open/indestructible/foundation/asphalt
+	icon = 'icons/turf/floors.dmi'
+	icon_state = "asphalt"
+	name = "asphalt"
+
 /turf/open/Initalize_Atmos(time)
 	excited = FALSE
 	update_visuals()

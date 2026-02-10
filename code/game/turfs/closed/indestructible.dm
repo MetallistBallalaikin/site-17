@@ -380,7 +380,7 @@ INITIALIZE_IMMEDIATE(/turf/closed/indestructible/splashscreen)
 	smoothing_groups = SMOOTH_GROUP_WALLS
 	canSmoothWith = SMOOTH_GROUP_WALLS
 
-/turf/closed/facility
+/turf/closed/indestructible/facility
 	name = "Facility wall"
 	desc = ""
 	icon = 'icons/turf/walls/bimmer_walls.dmi'
@@ -389,3 +389,17 @@ INITIALIZE_IMMEDIATE(/turf/closed/indestructible/splashscreen)
 	smoothing_flags = SMOOTH_BITMASK
 	smoothing_groups = SMOOTH_GROUP_WALLS + SMOOTH_GROUP_CLOSED_TURFS
 	canSmoothWith = SMOOTH_GROUP_WALLS
+
+
+/turf/closed/indestructible/facility/reinforced
+	icon = 'icons/turf/walls/solid_wall_reinforced.dmi'
+	icon_state = "wall-0"
+	base_icon_state = "wall"
+	smoothing_groups = SMOOTH_GROUP_WALLS + SMOOTH_GROUP_CLOSED_TURFS
+
+/turf/closed/indestructible/facility/reinforced/dark
+	icon = 'icons/turf/walls/solid_wall_reinforced.dmi'
+	icon_state = "wall-0"
+	base_icon_state = "wall"
+	smoothing_groups = SMOOTH_GROUP_WALLS + SMOOTH_GROUP_CLOSED_TURFS
+	color = "#272727"
