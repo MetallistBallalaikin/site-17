@@ -36,6 +36,10 @@
 			footstep_sounds = GLOB.barefootstep
 		if(FOOTSTEP_MOB_HEAVY)
 			footstep_sounds = GLOB.heavyfootstep
+		if(FOOTSTEP_MOB_RATTLE)
+			footstep_sounds = 'sound/_foundation/SCP/footstep/rattle2.ogg' ///statue rattle
+			src.e_range = 2 + e_range
+			src.volume = 95*volume
 		if(FOOTSTEP_MOB_SHOE)
 			footstep_sounds = GLOB.footstep
 		if(FOOTSTEP_MOB_RUST)

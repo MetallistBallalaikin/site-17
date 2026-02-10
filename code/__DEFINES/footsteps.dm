@@ -29,6 +29,12 @@
 #define FOOTSTEP_OBJ_MACHINE "footstep_machine"
 #define FOOTSTEP_OBJ_ROBOT "footstep_robot"
 
+////////////////////////
+//foundation footsteps//
+////////////////////////
+//SCP footstep
+#define FOOTSTEP_MOB_RATTLE "footstep_rattle"
+
 //priority defines for the footstep_override element
 #define STEP_SOUND_NO_PRIORITY 0
 #define STEP_SOUND_CONVEYOR_PRIORITY 1
@@ -188,6 +194,26 @@ GLOBAL_LIST_INIT(clawfootstep, list(
 		'sound/effects/footstep/lava3.ogg'), 100, 0),
 	FOOTSTEP_MEAT = list(list(
 		'sound/effects/meatslap.ogg'), 100, 0),
+))
+
+//scp footsteps list
+GLOBAL_LIST_INIT(rattlefootstep,list(
+	FOOTSTEP_RATTLE = list(list(
+		'sound/_foundation/SCP/footstep/rattle1.ogg',
+		'sound/_foundation/SCP/footstep/rattle2.ogg',
+		'sound/_foundation/SCP/footstep/rattle3.ogg'), 100, 2),
+	FOOTSTEP_WATER = list(list(
+		'sound/effects/footstep/water/water1.ogg',
+		'sound/effects/footstep/water/water2.ogg',
+		'sound/effects/footstep/water/water3.ogg',
+		'sound/effects/footstep/water/water4.ogg'), 100, 2),
+	FOOTSTEP_LAVA = list(list(
+		'sound/effects/footstep/lava1.ogg',
+		'sound/effects/footstep/lava2.ogg',
+		'sound/effects/footstep/lava3.ogg'), 100, 0),
+	FOOTSTEP_MEAT = list(list(
+		'sound/effects/meatslap.ogg'), 100, 0),
+
 ))
 
 //heavy footsteps list

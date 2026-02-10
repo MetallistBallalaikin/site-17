@@ -37,7 +37,7 @@
 	unsuitable_cold_damage = 0
 	unsuitable_heat_damage = 0
 
-	animate_movement = NO_STEPS // Do not animate movement, you jump around as you're a scary statue.
+	/// animate_movement = NO_STEPS // Do not animate movement, you jump around as you're a scary statue.
 	hud_possible = list(ANTAG_HUD)
 
 	// Dim purple, I want it to be possible to miss people in the dark but not easy to
@@ -157,3 +157,60 @@
 /mob/living/basic/statue/frosty/Initialize(mapload)
 	. = ..()
 	AddElement(/datum/element/death_drops, /obj/item/dnainjector/geladikinesis)
+
+/mob/living/basic/statue/scp173
+	name = "Odd statue"
+	desc = "It is constructed from concrete and rebal with traces of Krylon brand spray paint"
+	icon = 'icons/_SCP/scp-173.dmi'
+	icon_dead = "173"
+	icon_living = "173"
+	icon_state = "173"
+
+	speed = -0.2
+	health = 7000
+	maxHealth = 7000
+	obj_damage = 0
+	melee_damage_lower = 175
+	melee_damage_upper = 250
+
+	faction = list(FACTION_STATUE)
+
+	attack_sound = 'sound/_foundation/SCP/attack/neckSnap1.ogg'
+	attack_verb_continuous = "snaps"
+	attack_verb_simple = "snap"
+	attack_vis_effect = ATTACK_EFFECT_DISARM
+
+	move_force = MOVE_FORCE_EXTREMELY_WEAK
+	move_resist = MOVE_FORCE_OVERPOWERING
+	pull_force = MOVE_FORCE_EXTREMELY_WEAK /// cant push, cant be pushed
+
+	lighting_cutoff_red = 45
+	lighting_cutoff_green = 10
+	lighting_cutoff_blue = 10 /// red nightvision
+
+	melee_attack(atom/target, list/modifiers, ignore_cooldown = FALSE)
+		if(ishuman(target))
+			var/mob/living/carbon/human/H = target
+			snap_human(H)
+			return TRUE
+		return ..()
+
+mob/living/basic/statue/scp173/proc/snap_human(mob/living/carbon/human/H)
+	if(!H || H.stat == DEAD)
+		return //* no head - no neck snap
+
+	var/obj/item/bodypart/head = H.get_bodypart(BODY_ZONE_HEAD)
+	if(!head)
+		return
+
+	H.apply_damage(50, BRUTE, BODY_ZONE_HEAD)
+	head.force_wound_upwards(/datum/wound/blunt/bone/critical)
+	H.death()
+
+	playsound(src, pick('sound/_foundation/SCP/attack/neckSnap1.ogg', 'sound/_foundation/SCP/attack/neckSnap3.ogg'), 95, TRUE)
+
+
+
+/mob/living/basic/statue/scp173/Initialize(mapload)
+	. = ..()
+	AddElement(/datum/element/footstep, footstep_type = FOOTSTEP_MOB_RATTLE)
